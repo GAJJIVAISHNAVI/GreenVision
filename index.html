@@ -1,0 +1,1843 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="GreenVision - Smart Plant and Crop Identification Guide">
+
+    <meta name="theme-color" content="#1f7a45">
+
+    <title>GreenVision | Smart Plant & Crop Guide</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =====================================================
+         NATURE BACKGROUND EFFECTS
+    ====================================================== -->
+
+    <div class="nature-background">
+        <div class="floating-leaf leaf-1">🍃</div>
+        <div class="floating-leaf leaf-2">🌿</div>
+        <div class="floating-leaf leaf-3">🍃</div>
+        <div class="floating-leaf leaf-4">🌱</div>
+        <div class="floating-leaf leaf-5">🍃</div>
+    </div>
+
+
+    <!-- =====================================================
+         NAVIGATION BAR
+    ====================================================== -->
+
+    <header class="navbar">
+
+        <div class="nav-container">
+
+            <a href="#home" class="logo">
+                <span class="logo-icon">🌿</span>
+                <span class="logo-text">GreenVision</span>
+            </a>
+
+            <nav class="nav-menu">
+
+                <a href="#home">Home</a>
+
+                <a href="#identify">Identify Plant</a>
+
+                <a href="#crops">Crops</a>
+
+                <a href="#flowers">Flowers</a>
+
+                <a href="#fruits">Fruits</a>
+
+                <a href="#vegetables">Vegetables</a>
+
+                <a href="#medicinal">Medicinal</a>
+
+                <a href="#about">About</a>
+
+            </nav>
+
+            <a href="#identify" class="nav-button">
+                Identify Now
+            </a>
+
+            <button class="mobile-menu-button" id="mobileMenuButton">
+                ☰
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================================
+         MOBILE MENU
+    ====================================================== -->
+
+    <div class="mobile-menu" id="mobileMenu">
+
+        <a href="#home">Home</a>
+
+        <a href="#identify">Identify Plant</a>
+
+        <a href="#crops">Crops</a>
+
+        <a href="#flowers">Flowers</a>
+
+        <a href="#fruits">Fruits</a>
+
+        <a href="#vegetables">Vegetables</a>
+
+        <a href="#medicinal">Medicinal</a>
+
+        <a href="#about">About</a>
+
+    </div>
+
+
+    <!-- =====================================================
+         HERO SECTION
+    ====================================================== -->
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+
+                <div class="hero-badge">
+                    🌱 AI-Powered Plant Guide
+                </div>
+
+                <h1>
+                    Identify Your Plant.
+                    <span>Understand Your Crop.</span>
+                </h1>
+
+                <p>
+                    Upload a photo and discover what plant or crop you have,
+                    how to grow it, what soil it needs, and how it can be used.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#identify" class="primary-button">
+                        🌿 Identify a Plant
+                    </a>
+
+                    <a href="#explore" class="secondary-button">
+                        Explore Plants
+                    </a>
+
+                </div>
+
+                <div class="hero-stats">
+
+                    <div class="stat">
+                        <strong>50+</strong>
+                        <span>Plants</span>
+                    </div>
+
+                    <div class="stat">
+                        <strong>5</strong>
+                        <span>Categories</span>
+                    </div>
+
+                    <div class="stat">
+                        <strong>🌱</strong>
+                        <span>Nature Guide</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="scroll-indicator">
+                <span>Scroll to explore</span>
+                <span class="scroll-arrow">↓</span>
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             IDENTIFY PLANT SECTION
+        ====================================================== -->
+
+        <section class="identify-section section" id="identify">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    🌱 PLANT IDENTIFICATION
+                </span>
+
+                <h2>
+                    What Plant Is This?
+                </h2>
+
+                <p>
+                    Take a photo or upload an image from your gallery
+                    to discover more about your plant.
+                </p>
+
+            </div>
+
+
+            <div class="upload-container">
+
+                <!-- Upload Card -->
+
+                <div class="upload-card" id="uploadCard">
+
+                    <div class="upload-icon">
+                        📸
+                    </div>
+
+                    <h3>
+                        Upload Your Plant Photo
+                    </h3>
+
+                    <p>
+                        Drag & drop an image here or choose an option below
+                    </p>
+
+
+                    <div class="upload-buttons">
+
+                        <!-- Gallery -->
+
+                        <label for="galleryInput" class="upload-button gallery-button">
+
+                            🖼️
+                            <span>Gallery</span>
+
+                        </label>
+
+                        <input
+                            type="file"
+                            id="galleryInput"
+                            accept="image/*"
+                            hidden
+                        >
+
+
+                        <!-- Camera -->
+
+                        <label for="cameraInput" class="upload-button camera-button">
+
+                            📷
+                            <span>Camera</span>
+
+                        </label>
+
+                        <input
+                            type="file"
+                            id="cameraInput"
+                            accept="image/*"
+                            capture="environment"
+                            hidden
+                        >
+
+                    </div>
+
+
+                    <div class="upload-note">
+
+                        JPG, JPEG, PNG or WEBP • Maximum 10MB
+
+                    </div>
+
+                </div>
+
+
+                <!-- Image Preview -->
+
+                <div class="image-preview-card" id="imagePreviewCard">
+
+                    <div class="preview-header">
+
+                        <h3>
+                            Selected Image
+                        </h3>
+
+                        <button id="removeImageButton">
+                            ✕
+                        </button>
+
+                    </div>
+
+                    <div class="image-preview">
+
+                        <img
+                            id="previewImage"
+                            src=""
+                            alt="Selected plant preview"
+                        >
+
+                    </div>
+
+                    <button
+                        class="analyze-button"
+                        id="analyzeButton"
+                    >
+                        🔍 Analyze Plant
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Loading -->
+
+            <div class="loading-section" id="loadingSection">
+
+                <div class="plant-loader">
+                    🌱
+                </div>
+
+                <h3>
+                    Analyzing your plant...
+                </h3>
+
+                <p>
+                    Discovering plant information
+                </p>
+
+                <div class="loading-bar">
+                    <div></div>
+                </div>
+
+            </div>
+
+
+            <!-- =================================================
+                 IDENTIFICATION RESULT
+            ================================================== -->
+
+            <div class="result-section" id="resultSection">
+
+                <div class="result-header">
+
+                    <span class="result-label">
+                        🌿 IDENTIFICATION RESULT
+                    </span>
+
+                    <h2>
+                        Your Plant Has Been Identified
+                    </h2>
+
+                </div>
+
+
+                <!-- Plant Main Result -->
+
+                <div class="plant-result-card">
+
+                    <div class="result-image">
+
+                        <img
+                            id="resultPlantImage"
+                            src=""
+                            alt="Identified plant"
+                        >
+
+                    </div>
+
+
+                    <div class="result-information">
+
+                        <span class="category-badge" id="resultCategory">
+                            Vegetable Crop
+                        </span>
+
+                        <h2 id="resultPlantName">
+                            Tomato
+                        </h2>
+
+                        <p class="scientific-name" id="resultScientificName">
+                            Solanum lycopersicum
+                        </p>
+
+
+                        <div class="confidence">
+
+                            <div class="confidence-top">
+
+                                <span>Identification Confidence</span>
+
+                                <strong id="confidenceValue">
+                                    95%
+                                </strong>
+
+                            </div>
+
+                            <div class="confidence-bar">
+
+                                <div
+                                    id="confidenceProgress"
+                                    style="width:95%"
+                                ></div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =================================================
+                     PLANT DETAILS
+                ================================================== -->
+
+                <div class="information-grid">
+
+
+                    <!-- Soil -->
+
+                    <article class="info-card soil-card">
+
+                        <div class="info-icon">
+                            🌱
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Suitable Soil
+                            </h3>
+
+                            <p id="soilType">
+                                Well-drained loamy soil
+                            </p>
+
+                            <span id="soilDetails">
+                                Rich in organic matter with good drainage.
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Water -->
+
+                    <article class="info-card water-card">
+
+                        <div class="info-icon">
+                            💧
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Water Requirements
+                            </h3>
+
+                            <p id="waterLevel">
+                                Medium
+                            </p>
+
+                            <span id="waterDetails">
+                                Regular watering while avoiding waterlogging.
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Sunlight -->
+
+                    <article class="info-card sunlight-card">
+
+                        <div class="info-icon">
+                            ☀️
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Sunlight
+                            </h3>
+
+                            <p id="sunlightLevel">
+                                Full Sun
+                            </p>
+
+                            <span id="sunlightDetails">
+                                Around 6–8 hours of sunlight daily.
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Climate -->
+
+                    <article class="info-card climate-card">
+
+                        <div class="info-icon">
+                            🌡️
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Suitable Climate
+                            </h3>
+
+                            <p id="climateType">
+                                Warm Climate
+                            </p>
+
+                            <span id="climateDetails">
+                                Best suited to warm growing conditions.
+                            </span>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <!-- =================================================
+                     FERTILIZER
+                ================================================== -->
+
+                <div class="detail-section fertilizer-section">
+
+                    <div class="detail-icon">
+                        🌾
+                    </div>
+
+                    <div class="detail-content">
+
+                        <span class="detail-label">
+                            FERTILIZER GUIDE
+                        </span>
+
+                        <h2>
+                            Recommended Fertilizers
+                        </h2>
+
+                        <p>
+                            General fertilizer recommendations for healthy
+                            plant growth.
+                        </p>
+
+
+                        <div class="fertilizer-grid">
+
+                            <div class="fertilizer-item">
+
+                                <strong>
+                                    🌿 Organic
+                                </strong>
+
+                                <span id="organicFertilizer">
+                                    Compost & well-rotted manure
+                                </span>
+
+                            </div>
+
+                            <div class="fertilizer-item">
+
+                                <strong>
+                                    🧪 NPK
+                                </strong>
+
+                                <span id="npkFertilizer">
+                                    Balanced NPK fertilizer
+                                </span>
+
+                            </div>
+
+                            <div class="fertilizer-item">
+
+                                <strong>
+                                    🌱 Soil Nutrition
+                                </strong>
+
+                                <span id="soilNutrition">
+                                    Add organic matter regularly
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="info-warning">
+
+                            ⚠️ Fertilizer recommendations are general guidance.
+                            For accurate application, consider a soil test or
+                            consult an agricultural expert.
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =================================================
+                     PRODUCE
+                ================================================== -->
+
+                <div class="detail-section produce-section">
+
+                    <div class="detail-icon">
+                        🍅
+                    </div>
+
+                    <div class="detail-content">
+
+                        <span class="detail-label">
+                            WHAT DOES IT PRODUCE?
+                        </span>
+
+                        <h2>
+                            Plant Produce
+                        </h2>
+
+                        <p id="produceDescription">
+                            This plant produces edible vegetables.
+                        </p>
+
+
+                        <div class="produce-tags">
+
+                            <span id="produceTag">
+                                🍅 Tomato
+                            </span>
+
+                            <span>
+                                🌱 Seeds
+                            </span>
+
+                            <span>
+                                🍃 Leaves
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =================================================
+                     MEDICINAL INFORMATION
+                ================================================== -->
+
+                <div class="detail-section medicinal-info-section">
+
+                    <div class="detail-icon">
+                        🌿
+                    </div>
+
+                    <div class="detail-content">
+
+                        <span class="detail-label">
+                            MEDICINAL INFORMATION
+                        </span>
+
+                        <h2>
+                            Medicinal / Traditional Uses
+                        </h2>
+
+                        <div class="medicinal-status">
+
+                            <span>
+                                Medicinal Plant:
+                            </span>
+
+                            <strong id="medicinalStatus">
+                                NO
+                            </strong>
+
+                        </div>
+
+                        <p id="medicinalDescription">
+                            This plant is primarily grown as a food crop.
+                        </p>
+
+                        <div class="medical-warning">
+
+                            ℹ️ Traditional plant information is provided for
+                            educational purposes only and should not replace
+                            professional medical advice.
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             EXPLORE PLANTS
+        ====================================================== -->
+
+        <section class="explore-section section" id="explore">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    🌿 EXPLORE THE PLANT WORLD
+                </span>
+
+                <h2>
+                    Discover Plants & Crops
+                </h2>
+
+                <p>
+                    Explore different categories and learn about plants
+                    around you.
+                </p>
+
+            </div>
+
+
+            <!-- =================================================
+                 FLOWERS
+            ================================================== -->
+
+            <section class="plant-category flower-theme" id="flowers">
+
+                <div class="category-heading">
+
+                    <div>
+
+                        <span>
+                            🌸 FLOWER PLANTS
+                        </span>
+
+                        <h2>
+                            Blooming Beauty
+                        </h2>
+
+                        <p>
+                            Explore beautiful flowering plants and discover
+                            their growing requirements.
+                        </p>
+
+                    </div>
+
+                    <div class="category-decoration">
+                        🌸 🌺 🌼
+                    </div>
+
+                </div>
+
+
+                <div class="plant-grid">
+
+                    <!-- Rose -->
+
+                    <article class="plant-card">
+
+                        <div class="plant-card-image">
+                            <img
+                                src="assets/Plants/rose.jpg"
+                                alt="Rose"
+                                onerror="this.style.display='none'"
+                            >
+                            <span>🌹</span>
+                        </div>
+
+                        <div class="plant-card-content">
+
+                            <span class="plant-type">
+                                Flower
+                            </span>
+
+                            <h3>
+                                Rose
+                            </h3>
+
+                            <p>
+                                A popular flowering plant known for its
+                                beautiful and fragrant flowers.
+                            </p>
+
+                            <button
+                                class="explore-button"
+                                data-plant="rose"
+                            >
+                                Explore →
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Jasmine -->
+
+                    <article class="plant-card">
+
+                        <div class="plant-card-image">
+                            <img
+                                src="assets/Plants/jasmine.jpg"
+                                alt="Jasmine"
+                                onerror="this.style.display='none'"
+                            >
+                            <span>🌼</span>
+                        </div>
+
+                        <div class="plant-card-content">
+
+                            <span class="plant-type">
+                                Flower
+                            </span>
+
+                            <h3>
+                                Jasmine
+                            </h3>
+
+                            <p>
+                                A fragrant flowering plant commonly grown
+                                in warm climates.
+                            </p>
+
+                            <button
+                                class="explore-button"
+                                data-plant="jasmine"
+                            >
+                                Explore →
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Sunflower -->
+
+                    <article class="plant-card">
+
+                        <div class="plant-card-image">
+                            <img
+                                src="assets/Plants/sunflower.jpg"
+                                alt="Sunflower"
+                                onerror="this.style.display='none'"
+                            >
+                            <span>🌻</span>
+                        </div>
+
+                        <div class="plant-card-content">
+
+                            <span class="plant-type">
+                                Flower
+                            </span>
+
+                            <h3>
+                                Sunflower
+                            </h3>
+
+                            <p>
+                                A bright flowering plant that grows well
+                                in full sunlight.
+                            </p>
+
+                            <button
+                                class="explore-button"
+                                data-plant="sunflower"
+                            >
+                                Explore →
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Marigold -->
+
+                    <article class="plant-card">
+
+                        <div class="plant-card-image">
+                            <img
+                                src="assets/Plants/marigold.jpg"
+                                alt="Marigold"
+                                onerror="this.style.display='none'"
+                            >
+                            <span>🌼</span>
+                        </div>
+
+                        <div class="plant-card-content">
+
+                            <span class="plant-type">
+                                Flower
+                            </span>
+
+                            <h3>
+                                Marigold
+                            </h3>
+
+                            <p>
+                                A colorful flowering plant commonly grown
+                                in gardens and farms.
+                            </p>
+
+                            <button
+                                class="explore-button"
+                                data-plant="marigold"
+                            >
+                                Explore →
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Hibiscus -->
+
+                    <article class="plant-card">
+
+                        <div class="plant-card-image">
+                            <img
+                                src="assets/Plants/hibiscus.jpg"
+                                alt="Hibiscus"
+                                onerror="this.style.display='none'"
+                            >
+                            <span>🌺</span>
+                        </div>
+
+                        <div class="plant-card-content">
+
+                            <span class="plant-type">
+                                Flower
+                            </span>
+
+                            <h3>
+                                Hibiscus
+                            </h3>
+
+                            <p>
+                                A tropical flowering plant with large,
+                                colorful flowers.
+                            </p>
+
+                            <button
+                                class="explore-button"
+                                data-plant="hibiscus"
+                            >
+                                Explore →
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Lotus -->
+
+                    <article class="plant-card">
+
+                        <div class="plant-card-image">
+                            <img
+                                src="assets/Plants/lotus.jpg"
+                                alt="Lotus"
+                                onerror="this.style.display='none'"
+                            >
+                            <span>🪷</span>
+                        </div>
+
+                        <div class="plant-card-content">
+
+                            <span class="plant-type">
+                                Flower
+                            </span>
+
+                            <h3>
+                                Lotus
+                            </h3>
+
+                            <p>
+                                An aquatic flowering plant that grows in
+                                ponds and shallow water.
+                            </p>
+
+                            <button
+                                class="explore-button"
+                                data-plant="lotus"
+                            >
+                                Explore →
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 CROPS
+            ================================================== -->
+
+            <section class="plant-category crop-theme" id="crops">
+
+                <div class="category-heading">
+
+                    <div>
+
+                        <span>
+                            🌾 CROP PLANTS
+                        </span>
+
+                        <h2>
+                            From Farm to Table
+                        </h2>
+
+                        <p>
+                            Learn about important agricultural crops.
+                        </p>
+
+                    </div>
+
+                    <div class="category-decoration">
+                        🌾 🌱 🚜
+                    </div>
+
+                </div>
+
+
+                <div class="plant-grid">
+
+                    <article class="plant-card">
+                        <div class="plant-card-image">
+                            <span>🌾</span>
+                        </div>
+                        <div class="plant-card-content">
+                            <span class="plant-type">Crop</span>
+                            <h3>Rice</h3>
+                            <p>A major cereal crop commonly grown in flooded fields.</p>
+                            <button class="explore-button" data-plant="rice">Explore →</button>
+                        </div>
+                    </article>
+
+                    <article class="plant-card">
+                        <div class="plant-card-image">
+                            <span>🌾</span>
+                        </div>
+                        <div class="plant-card-content">
+                            <span class="plant-type">Crop</span>
+                            <h3>Wheat</h3>
+                            <p>An important cereal crop used for flour and food products.</p>
+                            <button class="explore-button" data-plant="wheat">Explore →</button>
+                        </div>
+                    </article>
+
+                    <article class="plant-card">
+                        <div class="plant-card-image">
+                            <span>🌽</span>
+                        </div>
+                        <div class="plant-card-content">
+                            <span class="plant-type">Crop</span>
+                            <h3>Maize</h3>
+                            <p>A versatile cereal crop used for food, feed and industry.</p>
+                            <button class="explore-button" data-plant="maize">Explore →</button>
+                        </div>
+                    </article>
+
+                    <article class="plant-card">
+                        <div class="plant-card-image">
+                            <span>🌿</span>
+                        </div>
+                        <div class="plant-card-content">
+                            <span class="plant-type">Crop</span>
+                            <h3>Cotton</h3>
+                            <p>A fiber crop widely grown for textile production.</p>
+                            <button class="explore-button" data-plant="cotton">Explore →</button>
+                        </div>
+                    </article>
+
+                    <article class="plant-card">
+                        <div class="plant-card-image">
+                            <span>🎋</span>
+                        </div>
+                        <div class="plant-card-content">
+                            <span class="plant-type">Crop</span>
+                            <h3>Sugarcane</h3>
+                            <p>A tall crop cultivated primarily for sugar production.</p>
+                            <button class="explore-button" data-plant="sugarcane">Explore →</button>
+                        </div>
+                    </article>
+
+                    <article class="plant-card">
+                        <div class="plant-card-image">
+                            <span>🥜</span>
+                        </div>
+                        <div class="plant-card-content">
+                            <span class="plant-type">Crop</span>
+                            <h3>Groundnut</h3>
+                            <p>An oilseed and food crop that develops pods underground.</p>
+                            <button class="explore-button" data-plant="groundnut">Explore →</button>
+                        </div>
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 VEGETABLES
+            ================================================== -->
+
+            <section class="plant-category vegetable-theme" id="vegetables">
+
+                <div class="category-heading">
+
+                    <div>
+
+                        <span>
+                            🥕 VEGETABLE PLANTS
+                        </span>
+
+                        <h2>
+                            Fresh From the Garden
+                        </h2>
+
+                        <p>
+                            Discover vegetables and learn how they grow.
+                        </p>
+
+                    </div>
+
+                    <div class="category-decoration">
+                        🥕 🍅 🥬
+                    </div>
+
+                </div>
+
+
+                <div class="plant-grid">
+
+                    <article class="plant-card">
+                        <div class="plant-card-image"><span>🍅</span></div>
+                        <div class="plant-card-content">
+                            <span class="plant-type">Vegetable</span>
+                            <h3>Tomato</h3>
+                            <p>A popular warm-season vegetable crop.</p>
+                            <button class="explore-button" data-plant="tomato">Explore →</button>
+                        </div>
+                    </article>
+
+                    <article class="plant-card">
+                        <div class="plant-card-image"><span>🥔</span></div>
+                        <div class="plant-card-content">
+                            <span class="plant-type">Vegetable</span>
+                            <h3>Potato</h3>
+                            <p>An underground tuber crop used in many dishes.</p>
+                            <button class="explore-button" data-plant="potato">Explore →</button>
+                        </div>
+                    </article>
+
+                    <article class="plant-card">
+                        <div class="plant-card-image"><span>🍆</span></div>
+                        <div class="plant-card-content">
+                            <span class="plant-type">Vegetable</span>
+                            <h3>Brinjal</h3>
+                            <p>A warm-season vegetable also known as eggplant.</p>
+                            <button class="explore-button" data-plant="brinjal">Explore →</button>
+                        </div>
+                    </article>
+
+                    <article class="plant-card">
+                        <div class="plant-card-image"><span>🥕</span></div>
+                        <div class="plant-card-content">
+                            <span class="plant-type">Vegetable</span>
+                            <h3>Carrot</h3>
+                            <p>A root vegetable known for its crisp texture.</p>
+                            <button class="explore-button" data-plant="carrot">Explore →</button>
+                        </div>
+                    </article>
+
+                    <article class="plant-card">
+                        <div class="plant-card-image"><span>🥬</span></div>
+                        <div class="plant-card-content">
+                            <span class="plant-type">Vegetable</span>
+                            <h3>Spinach</h3>
+                            <p>A leafy green vegetable rich in nutrients.</p>
+                            <button class="explore-button" data-plant="spinach">Explore →</button>
+                        </div>
+                    </article>
+
+                    <article class="plant-card">
+                        <div class="plant-card-image"><span>🥬</span></div>
+                        <div class="plant-card-content">
+                            <span class="plant-type">Vegetable</span>
+                            <h3>Cabbage</h3>
+                            <p>A cool-season leafy vegetable crop.</p>
+                            <button class="explore-button" data-plant="cabbage">Explore →</button>
+                        </div>
+                    </article>
+
+                    <article class="plant-card">
+                        <div class="plant-card-image"><span>🌱</span></div>
+                        <div class="plant-card-content">
+                            <span class="plant-type">Vegetable</span>
+                            <h3>Lady Finger</h3>
+                            <p>A warm-season vegetable also called okra.</p>
+                            <button class="explore-button" data-plant="okra">Explore →</button>
+                        </div>
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 FRUITS
+            ================================================== -->
+
+            <section class="plant-category fruit-theme" id="fruits">
+
+                <div class="category-heading">
+
+                    <div>
+
+                        <span>
+                            🍎 FRUIT PLANTS
+                        </span>
+
+                        <h2>
+                            Explore the Orchard
+                        </h2>
+
+                        <p>
+                            Discover fruit plants and their growing conditions.
+                        </p>
+
+                    </div>
+
+                    <div class="category-decoration">
+                        🍎 🥭 🍊
+                    </div>
+
+                </div>
+
+
+                <div class="plant-grid">
+
+                    <article class="plant-card">
+                        <div class="plant-card-image"><span>🥭</span></div>
+                        <div class="plant-card-content">
+                            <span class="plant-type">Fruit</span>
+                            <h3>Mango</h3>
+                            <p>A tropical fruit tree known for its sweet fruits.</p>
+                            <button class="explore-button" data-plant="mango">Explore →</button>
+                        </div>
+                    </article>
+
+                    <article class="plant-card">
+                        <div class="plant-card-image"><span>🍌</span></div>
+                        <div class="plant-card-content">
+                            <span class="plant-type">Fruit</span>
+                            <h3>Banana</h3>
+                            <p>A tropical plant that produces nutritious fruits.</p>
+                            <button class="explore-button" data-plant="banana">Explore →</button>
+                        </div>
+                    </article>
+
+                    <article class="plant-card">
+                        <div class="plant-card-image"><span>🍎</span></div>
+                        <div class="plant-card-content">
+                            <span class="plant-type">Fruit</span>
+                            <h3>Apple</h3>
+                            <p>A fruit tree commonly grown in cooler climates.</p>
+                            <button class="explore-button" data-plant="apple">Explore →</button>
+                        </div>
+                    </article>
+
+                    <article class="plant-card">
+                        <div class="plant-card-image"><span>🍊</span></div>
+                        <div class="plant-card-content">
+                            <span class="plant-type">Fruit</span>
+                            <h3>Orange</h3>
+                            <p>A citrus fruit tree that grows well in warm climates.</p>
+                            <button class="explore-button" data-plant="orange">Explore →</button>
+                        </div>
+                    </article>
+
+                    <article class="plant-card">
+                        <div class="plant-card-image"><span>🍈</span></div>
+                        <div class="plant-card-content">
+                            <span class="plant-type">Fruit</span>
+                            <h3>Guava</h3>
+                            <p>A tropical fruit tree known for its fragrant fruits.</p>
+                            <button class="explore-button" data-plant="guava">Explore →</button>
+                        </div>
+                    </article>
+
+                    <article class="plant-card">
+                        <div class="plant-card-image"><span>🥭</span></div>
+                        <div class="plant-card-content">
+                            <span class="plant-type">Fruit</span>
+                            <h3>Papaya</h3>
+                            <p>A tropical fruit plant that grows quickly in warm conditions.</p>
+                            <button class="explore-button" data-plant="papaya">Explore →</button>
+                        </div>
+                    </article>
+
+                    <article class="plant-card">
+                        <div class="plant-card-image"><span>❤️</span></div>
+                        <div class="plant-card-content">
+                            <span class="plant-type">Fruit</span>
+                            <h3>Pomegranate</h3>
+                            <p>A fruit plant that can tolerate relatively dry conditions.</p>
+                            <button class="explore-button" data-plant="pomegranate">Explore →</button>
+                        </div>
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 MEDICINAL PLANTS
+            ================================================== -->
+
+            <section class="plant-category medicinal-theme" id="medicinal">
+
+                <div class="category-heading">
+
+                    <div>
+
+                        <span>
+                            🌿 MEDICINAL PLANTS
+                        </span>
+
+                        <h2>
+                            Nature's Herbal Garden
+                        </h2>
+
+                        <p>
+                            Explore plants traditionally associated with
+                            herbal and medicinal uses.
+                        </p>
+
+                    </div>
+
+                    <div class="category-decoration">
+                        🌿 🍃 🌱
+                    </div>
+
+                </div>
+
+
+                <div class="plant-grid">
+
+                    <article class="plant-card">
+                        <div class="plant-card-image"><span>🌿</span></div>
+                        <div class="plant-card-content">
+                            <span class="plant-type">Medicinal</span>
+                            <h3>Tulsi</h3>
+                            <p>Aromatic herb widely used in traditional practices.</p>
+                            <button class="explore-button" data-plant="tulsi">Explore →</button>
+                        </div>
+                    </article>
+
+                    <article class="plant-card">
+                        <div class="plant-card-image"><span>🌵</span></div>
+                        <div class="plant-card-content">
+                            <span class="plant-type">Medicinal</span>
+                            <h3>Aloe Vera</h3>
+                            <p>A succulent plant commonly used in traditional skincare practices.</p>
+                            <button class="explore-button" data-plant="aloe">Explore →</button>
+                        </div>
+                    </article>
+
+                    <article class="plant-card">
+                        <div class="plant-card-image"><span>🌳</span></div>
+                        <div class="plant-card-content">
+                            <span class="plant-type">Medicinal</span>
+                            <h3>Neem</h3>
+                            <p>A traditional plant valued for many household and herbal uses.</p>
+                            <button class="explore-button" data-plant="neem">Explore →</button>
+                        </div>
+                    </article>
+
+                    <article class="plant-card">
+                        <div class="plant-card-image"><span>🌿</span></div>
+                        <div class="plant-card-content">
+                            <span class="plant-type">Medicinal</span>
+                            <h3>Ashwagandha</h3>
+                            <p>A herb used in traditional Ayurvedic practices.</p>
+                            <button class="explore-button" data-plant="ashwagandha">Explore →</button>
+                        </div>
+                    </article>
+
+                    <article class="plant-card">
+                        <div class="plant-card-image"><span>🌱</span></div>
+                        <div class="plant-card-content">
+                            <span class="plant-type">Medicinal</span>
+                            <h3>Mint</h3>
+                            <p>An aromatic herb used in food and traditional preparations.</p>
+                            <button class="explore-button" data-plant="mint">Explore →</button>
+                        </div>
+                    </article>
+
+                    <article class="plant-card">
+                        <div class="plant-card-image"><span>🟡</span></div>
+                        <div class="plant-card-content">
+                            <span class="plant-type">Medicinal</span>
+                            <h3>Turmeric</h3>
+                            <p>A rhizomatous plant widely used as a spice and in traditional practices.</p>
+                            <button class="explore-button" data-plant="turmeric">Explore →</button>
+                        </div>
+                    </article>
+
+                    <article class="plant-card">
+                        <div class="plant-card-image"><span>🌿</span></div>
+                        <div class="plant-card-content">
+                            <span class="plant-type">Medicinal</span>
+                            <h3>Ginger</h3>
+                            <p>A widely used spice and traditional herbal ingredient.</p>
+                            <button class="explore-button" data-plant="ginger">Explore →</button>
+                        </div>
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 OTHER PLANTS
+            ================================================== -->
+
+            <section class="plant-category other-theme" id="other-plants">
+
+                <div class="category-heading">
+
+                    <div>
+
+                        <span>
+                            🌳 OTHER PLANTS
+                        </span>
+
+                        <h2>
+                            More From Nature
+                        </h2>
+
+                        <p>
+                            Explore trees, decorative plants and other
+                            useful plants.
+                        </p>
+
+                    </div>
+
+                    <div class="category-decoration">
+                        🌳 🎋 🌲
+                    </div>
+
+                </div>
+
+
+                <div class="plant-grid">
+
+                    <article class="plant-card">
+                        <div class="plant-card-image"><span>🥥</span></div>
+                        <div class="plant-card-content">
+                            <span class="plant-type">Tree</span>
+                            <h3>Coconut</h3>
+                            <p>A tropical palm that produces versatile fruits.</p>
+                            <button class="explore-button" data-plant="coconut">Explore →</button>
+                        </div>
+                    </article>
+
+                    <article class="plant-card">
+                        <div class="plant-card-image"><span>🎋</span></div>
+                        <div class="plant-card-content">
+                            <span class="plant-type">Plant</span>
+                            <h3>Bamboo</h3>
+                            <p>A fast-growing grass with many practical uses.</p>
+                            <button class="explore-button" data-plant="bamboo">Explore →</button>
+                        </div>
+                    </article>
+
+                    <article class="plant-card">
+                        <div class="plant-card-image"><span>🌳</span></div>
+                        <div class="plant-card-content">
+                            <span class="plant-type">Tree</span>
+                            <h3>Teak</h3>
+                            <p>A valuable timber tree grown in tropical regions.</p>
+                            <button class="explore-button" data-plant="teak">Explore →</button>
+                        </div>
+                    </article>
+
+                    <article class="plant-card">
+                        <div class="plant-card-image"><span>🪴</span></div>
+                        <div class="plant-card-content">
+                            <span class="plant-type">Indoor</span>
+                            <h3>Decorative Plants</h3>
+                            <p>Plants grown mainly for beauty and indoor decoration.</p>
+                            <button class="explore-button" data-plant="decorative">Explore →</button>
+                        </div>
+                    </article>
+
+                </div>
+
+            </section>
+
+        </section>
+
+
+        <!-- =====================================================
+             MY GARDEN
+        ====================================================== -->
+
+        <section class="garden-section section" id="garden">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    🌱 MY GARDEN
+                </span>
+
+                <h2>
+                    Your Personal Plant Collection
+                </h2>
+
+                <p>
+                    Save plants you discover and build your own digital garden.
+                </p>
+
+            </div>
+
+
+            <div class="garden-container" id="gardenContainer">
+
+                <div class="empty-garden">
+
+                    <div class="empty-garden-icon">
+                        🌱
+                    </div>
+
+                    <h3>
+                        Your garden is waiting!
+                    </h3>
+
+                    <p>
+                        Explore plants and add your favorites here.
+                    </p>
+
+                    <a href="#explore" class="primary-button">
+                        Explore Plants
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             ABOUT
+        ====================================================== -->
+
+        <section class="about-section section" id="about">
+
+            <div class="about-content">
+
+                <div class="about-text">
+
+                    <span class="section-label">
+                        🌍 ABOUT GREENVISION
+                    </span>
+
+                    <h2>
+                        Connecting People With Nature
+                    </h2>
+
+                    <p>
+                        GreenVision is a smart plant and crop guide designed
+                        to help students, farmers, gardeners and nature lovers
+                        understand the plants around them.
+                    </p>
+
+                    <p>
+                        Simply upload a plant photo and explore information
+                        about its identity, soil, climate, water requirements,
+                        fertilizers, produce and traditional uses.
+                    </p>
+
+                    <div class="about-features">
+
+                        <div>
+                            🌱
+                            <span>Plant Identification</span>
+                        </div>
+
+                        <div>
+                            🌾
+                            <span>Crop Guidance</span>
+                        </div>
+
+                        <div>
+                            🌿
+                            <span>Nature Knowledge</span>
+                        </div>
+
+                        <div>
+                            🌍
+                            <span>Eco Awareness</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="about-visual">
+
+                    <div class="nature-circle">
+
+                        <div class="orbit orbit-1"></div>
+
+                        <div class="orbit orbit-2"></div>
+
+                        <div class="center-plant">
+                            🌳
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================================
+         PLANT DETAIL MODAL
+    ====================================================== -->
+
+    <div class="plant-modal" id="plantModal">
+
+        <div class="modal-overlay" id="modalOverlay"></div>
+
+        <div class="modal-content">
+
+            <button
+                class="modal-close"
+                id="modalClose"
+            >
+                ✕
+            </button>
+
+
+            <div class="modal-image">
+
+                <div id="modalPlantEmoji">
+                    🌱
+                </div>
+
+            </div>
+
+
+            <div class="modal-information">
+
+                <span
+                    class="category-badge"
+                    id="modalCategory"
+                >
+                    Plant
+                </span>
+
+                <h2 id="modalPlantName">
+                    Plant Name
+                </h2>
+
+                <p
+                    class="scientific-name"
+                    id="modalScientificName"
+                >
+                    Scientific Name
+                </p>
+
+
+                <div class="modal-details-grid">
+
+                    <div>
+                        <span>🌱 Soil</span>
+                        <strong id="modalSoil">---</strong>
+                    </div>
+
+                    <div>
+                        <span>☀️ Sunlight</span>
+                        <strong id="modalSunlight">---</strong>
+                    </div>
+
+                    <div>
+                        <span>💧 Water</span>
+                        <strong id="modalWater">---</strong>
+                    </div>
+
+                    <div>
+                        <span>🌡️ Climate</span>
+                        <strong id="modalClimate">---</strong>
+                    </div>
+
+                    <div>
+                        <span>🌾 Fertilizer</span>
+                        <strong id="modalFertilizer">---</strong>
+                    </div>
+
+                    <div>
+                        <span>🌿 Medicinal</span>
+                        <strong id="modalMedicinal">---</strong>
+                    </div>
+
+                </div>
+
+
+                <div class="modal-description">
+
+                    <h3>
+                        About This Plant
+                    </h3>
+
+                    <p id="modalDescription">
+                        Plant information will appear here.
+                    </p>
+
+                </div>
+
+
+                <button
+                    class="garden-add-button"
+                    id="addToGardenButton"
+                >
+                    🌱 Add to My Garden
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+
+                <a href="#home" class="logo">
+
+                    <span class="logo-icon">
+                        🌿
+                    </span>
+
+                    <span class="logo-text">
+                        GreenVision
+                    </span>
+
+                </a>
+
+                <p>
+                    Smart technology inspired by nature.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <div>
+
+                    <h4>
+                        Explore
+                    </h4>
+
+                    <a href="#crops">Crops</a>
+                    <a href="#flowers">Flowers</a>
+                    <a href="#fruits">Fruits</a>
+
+                </div>
+
+
+                <div>
+
+                    <h4>
+                        Discover
+                    </h4>
+
+                    <a href="#vegetables">Vegetables</a>
+                    <a href="#medicinal">Medicinal</a>
+                    <a href="#identify">Identify Plant</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 GreenVision. Built with 🌱 for a greener future.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+```
